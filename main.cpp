@@ -11,6 +11,12 @@ struct Comic{
     string tags[tag_cap];
     int quantity;
 };
+// load comic function
+//save comic function
+//search and sort
+// search by author or by tag
+//  purchase and comic_count-1
+
 void add_comics(Comic comic[], int additions);
 void view_comics(Comic comic[], int comic_count);
 void modify_comics(Comic comic[], int comic_number);
@@ -19,7 +25,7 @@ int main(){
     int additions;
     int comic_number; //comic number is what the user will see for comic numbering ie index+1
     Comic comic[CAPACITY];
-    cout<<"Enter the number of comics you want to add: ";
+    cout<<"Enter the number of comics you want to add: "; // belongs to Add comics menu
     cin>>additions;
     cin.ignore(); 
     add_comics(comic, additions);
@@ -46,7 +52,7 @@ void add_comics(Comic comic[], int additions) {
 void view_comics(Comic comic[], int comic_count){
 
         for (int i=0;i<comic_count;i++){
-            cout<<i+1<<"."<<comic[i].title<<endl; //need formatting
+            cout<<i+1<<"."<<comic[i].title<<endl; //need formatting and other properties to be printed
     }
 
 }
