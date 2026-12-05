@@ -1,16 +1,17 @@
 #include <iostream>
 #include <string>
+#include <fstream>
 using namespace std;
-const int CAPACITY=100;
-const int tag_cap=6;
-int comic_count=0;
+const int CAPACITY=100; // Number of titles the store can have, doesn't define the quantity of the store but the quanity of titles the store can have
+const int tag_cap=6; //how many tags each comic can have
+int comic_count=0; // comic counter, ie how many comic titles the store currently holds, the index will be comic_count-1
 struct Comic{
     string title;
     string author;
     int price;
     string tags[tag_cap];
     int quantity;
-    int tag_count;
+    int tag_count=0;
 };
 // load comic function
 //save comic function
@@ -24,7 +25,7 @@ void modify_comics(Comic comic[], int comic_number);
 void remove_comic(Comic comic[], int comic_number);
 int main(){
     int additions;
-    int comic_number; //comic number is what the user will see for comic numbering ie index+1
+    int comic_number; //comic number is what the user will see for comic numbering ie index-1
     Comic comic[CAPACITY];
     cout<<"Enter the number of comics you want to add: "; // belongs to Add comics menu
     cin>>additions;
