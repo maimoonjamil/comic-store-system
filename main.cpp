@@ -13,7 +13,7 @@ struct Comic{
     int quantity;
     int tag_count=0;
 };
-
+//Fuck Haider
 // load comic function
 //save comic function
 //search and sort
@@ -73,7 +73,7 @@ void remove_comics(Comic comic[], int comic_number) {
         return;
     }
 
-     for (int i = comic_number-1; i < comic_count - 1; i++) { //shifts the array
+    for (int i = comic_number-1; i < comic_count - 1; i++) { //shifts the array
         comic[i] = comic[i + 1];
     }
 
