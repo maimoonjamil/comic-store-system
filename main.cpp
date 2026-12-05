@@ -13,6 +13,7 @@ struct Comic{
     int quantity;
     int tag_count=0;
 };
+
 // load comic function
 //save comic function
 //search and sort
@@ -22,7 +23,7 @@ struct Comic{
 void add_comics(Comic comic[], int additions);
 void view_comics(Comic comic[], int comic_count);
 void modify_comics(Comic comic[], int comic_number);
-void remove_comic(Comic comic[], int comic_number);
+void remove_comics(Comic comic[], int comic_number);
 int main(){
     int additions;
     int comic_number; //comic number is what the user will see for comic numbering ie index-1
@@ -66,7 +67,7 @@ void modify_comics(Comic comic[], int comic_number){
             comic[comic_number-1].title=temp_title;  
         }
 }
-void remove_comic(Comic comic[], int comic_number) {
+void remove_comics(Comic comic[], int comic_number) {
     if (comic_number < 1 or comic_number > comic_count) {
         cout << "Invalid comic number.\n"; //goes back to the menu
         return;
