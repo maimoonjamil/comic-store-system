@@ -10,12 +10,13 @@ struct Comic{
     int price;
     string tags[tag_cap];
     int quantity;
+    int tag_count;
 };
 // load comic function
 //save comic function
 //search and sort
 // search by author or by tag
-//  purchase and comic_count-1
+//  purchase and checkout
 
 void add_comics(Comic comic[], int additions);
 void view_comics(Comic comic[], int comic_count);
